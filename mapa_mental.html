@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Mental de Eletrostática - 8º Ano</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            font-family: 'Comic Sans MS', 'Arial', sans-serif;
+            color: white;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            border: 3px solid #ff6b6b;
+        }
+        
+        .header h1 {
+            color: #ffeb3b;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            font-size: 2.5em;
+        }
+        
+        .map-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .central-topic {
+            background: linear-gradient(45deg, #ff6b6b, #ffa726);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            font-size: 1.8em;
+            font-weight: bold;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            border: 4px solid #ffeb3b;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+        
+        .topic-group {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            border: 2px solid #4ecdc4;
+        }
+        
+        .topic-title {
+            background: #4ecdc4;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+        
+        .concept {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 5px solid #ffeb3b;
+            transition: transform 0.3s ease;
+        }
+        
+        .concept:hover {
+            transform: translateX(10px);
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .example {
+            background: rgba(106, 27, 154, 0.3);
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border-left: 4px solid #ab47bc;
+            font-style: italic;
+        }
+        
+        .interactive-area {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            text-align: center;
+            border: 2px dashed #ffeb3b;
+        }
+        
+        .quiz-button {
+            background: linear-gradient(45deg, #ff4081, #7c4dff);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 10px;
+            transition: transform 0.3s ease;
+        }
+        
+        .quiz-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .fun-fact {
+            background: rgba(255, 215, 0, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border: 2px solid #ffd700;
+        }
+        
+        @media (max-width: 768px) {
+            .map-container {
+                flex-direction: column;
+            }
+            
+            .topic-group {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>⚡ MAPA MENTAL DE ELETROSTÁTICA ⚡</h1>
+        <p>8º Ano - Ciências - Conceitos Fundamentais</p>
+    </div>
+    
+    <div class="map-container">
+        <div class="central-topic">
+            ELETROSTÁTICA - ESTUDO DAS CARGAS ELÉTRICAS EM REPOUSO
+        </div>
+        
+        <div class="topic-group">
+            <div class="topic-title">🔋 CONCEITOS BÁSICOS</div>
+            
+            <div class="concept">
+                <strong>Carga Elétrica:</strong> Propriedade das partículas que gera força elétrica
+            </div>
+            
+            <div class="concept">
+                <strong>Prótons:</strong> Carga positiva (+) no núcleo atômico
+            </div>
+            
+            <div class="concept">
+                <strong>Elétrons:</strong> Carga negativa (-) que orbita o núcleo
+            </div>
+            
+            <div class="concept">
+                <strong>Neutrons:</strong> Sem carga (neutros)
+            </div>
+            
+            <div class="example">
+                💡 Exemplo: Um átomo normal tem igual número de prótons e elétrons
+            </div>
+        </div>
+        
+        <div class="topic-group">
+            <div class="topic-title">⚡ TIPOS DE ELETRIZAÇÃO</div>
+            
+            <div class="concept">
+                <strong>Atrito:</strong> Esfregar dois materiais diferentes
+            </div>
+            
+            <div class="concept">
+                <strong>Contato:</strong> Tocar um corpo carregado em outro neutro
+            </div>
+            
+            <div class="concept">
+                <strong>Indução:</strong> Aproximar um corpo carregado sem tocar
+            </div>
+            
+            <div class="example">
+                💡 Exemplo: Pente no cabelo → eletrização por atrito
+            </div>
+            
+            <div class="fun-fact">
+                🎯 Curiosidade: Os raios são uma forma gigante de eletrostática na natureza!
+            </div>
+        </div>
+        
+        <div class="topic-group">
+            <div class="topic-title">🧲 LEI FUNDAMENTAL</div>
+            
+            <div class="concept">
+                <strong>Cargas Iguais:</strong> Se repelem (++ ou --)
+            </div>
+            
+            <div class="concept">
+                <strong>Cargas Diferentes:</strong> Se atraem (+ -)
+            </div>
+            
+            <div class="concept">
+                <strong>Condutores:</strong> Materiais que deixam cargas passarem
+            </div>
+            
+            <div class="concept">
+                <strong>Isolantes:</strong> Materiais que não deixam cargas passarem
+            </div>
+            
+            <div class="example">
+                💡 Exemplo: Metais são bons condutores, plástico é bom isolante
+            </div>
+        </div>
+    </div>
+    
+    <div class="interactive-area">
+        <h3>🎯 TESTE SEU CONHECIMENTO</h3>
+        <button class="quiz-button" onclick="showQuiz()">INICIAR QUIZ INTERATIVO</button>
+        <button class="quiz-button" onclick="showExperiments()">EXPERIÊNCIAS CASEIRAS</button>
+        
+        <div id="quiz-area" style="display: none; margin-top: 20px;">
+            <div class="concept">
+                <p><strong>Pergunta 1:</strong> O que acontece quando aproximamos dois pentes eletrizados?</p>
+                <button onclick="checkAnswer(1, 'repel')">Se repelem</button>
+                <button onclick="checkAnswer(1, 'attract')">Se atraem</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showQuiz() {
+            const quizArea = document.getElementById('quiz-area');
+            quizArea.style.display = 'block';
+            quizArea.innerHTML = `
+                <div class="concept">
+                    <p><strong>Pergunta 1:</strong> O que acontece quando aproximamos dois pentes eletrizados igualmente?</p>
+                    <button class="quiz-button" onclick="checkAnswer(1, 'repel')">⚡ Se repelem</button>
+                    <button class="quiz-button" onclick="checkAnswer(1, 'attract')">🧲 Se atraem</button>
+                </div>
+                <div class="concept">
+                    <p><strong>Pergunta 2:</strong> Qual material é melhor condutor de eletricidade?</p>
+                    <button class="quiz-button" onclick="checkAnswer(2, 'metal')">🔩 Metal</button>
+                    <button class="quiz-button" onclick="checkAnswer(2, 'plastic')">🪵 Plástico</button>
+                </div>
+            `;
+        }
+        
+        function showExperiments() {
+            const quizArea = document.getElementById('quiz-area');
+            quizArea.style.display = 'block';
+            quizArea.innerHTML = `
+                <div class="fun-fact">
+                    <h4>🧪 EXPERIÊNCIAS CASEIRAS:</h4>
+                    <p>1. Esfregue um balão na roupa e grude na parede</p>
+                    <p>2. Use um pente no cabelo e tente atrair pedacinhos de papel</p>
+                    <p>3. Observe os raios durante uma tempestade (com segurança!)</p>
+                </div>
+            `;
+        }
+        
+        function checkAnswer(question, answer) {
+            if (question === 1) {
+                if (answer === 'repel') {
+                    alert('🎉 CORRETO! Cargas iguais se repelem!');
+                } else {
+                    alert('❌ Tente novamente! Lembre: cargas iguais se repelem');
+                }
+            } else if (question === 2) {
+                if (answer === 'metal') {
+                    alert('🎉 CORRETO! Metais são ótimos condutores!');
+                } else {
+                    alert('❌ Plástico é isolante! Metais conduzem melhor');
+                }
+            }
+        }
+    </script>
+</body>
+</html>
